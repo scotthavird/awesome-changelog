@@ -12,6 +12,10 @@
 * [Keep a changelog](keepachangelog.com)
 * [Release notes yml spec](https://github.com/release-notes/release-notes-spec)
 
+## Aggregators
+
+* [Havoptic](https://havoptic.com/) - Changelog aggregator for AI coding tools (Cursor, Codex CLI, Gemini CLI, Kiro CLI)
+
 ---
 
 ### LICENSE
